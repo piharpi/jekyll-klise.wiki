@@ -1,4 +1,4 @@
-- [Home](blbla)
-- [Installation](blbla)
-- [Contributing](blbla)
-- [License](blbla)
+- [Home](https://github.com/piharpi/bangsring/wiki)
+- [Installation](https://github.com/piharpi/bangsring/wiki/Installation)
+- [Contributing](https://github.com/piharpi/bangsring/wiki/Contributing)
+- [License](https://github.com/piharpi/bangsring/wiki/License)
