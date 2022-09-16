@@ -1,1 +1,1 @@
-Welcome to the bangsring wiki!
+Welcome to the Klisé wiki!
